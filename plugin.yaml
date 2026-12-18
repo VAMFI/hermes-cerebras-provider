@@ -1,0 +1,16 @@
+name: cerebras-provider
+kind: model-provider
+version: "1.0.0"
+requires_hermes: ">=1.0.0"
+description: "Cerebras Inference model provider for Hermes Agent via API key (wafer-scale OpenAI-compatible Chat Completions with per-model reasoning_effort support)."
+author: VAMFI Inc.
+license: MIT
+homepage: https://github.com/VAMFI/hermes-cerebras-provider
+requires_env:
+  - name: CEREBRAS_API_KEY
+    description: Cerebras Inference API key (https://cloud.cerebras.ai/)
+    secret: true
+optional_env:
+  - name: CEREBRAS_BASE_URL
+    description: Optional custom or dedicated Cerebras API base URL
+    secret: false
